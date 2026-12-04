@@ -12,6 +12,7 @@
 | 做完了、不知道怎么继续打磨 | [ai-ux-audit](prompts/ai-ux-audit.md)（六维走查）· [ux-motion-polish](prompts/ux-motion-polish.md)（体验 + 动效两把深钻） |
 | 界面丑、没呼吸感、动效廉价 | [design-restraint](prompts/design-restraint.md) · [ux-motion-polish](prompts/ux-motion-polish.md)（动效）· [ai-ui-styling](experience/ai-ui-styling.md) · [perceived-performance](experience/perceived-performance.md) |
 | 上下文爆掉、配置不稳 | [context-management](experience/context-management.md) · [codex-team-and-iteration](experience/codex-team-and-iteration.md) |
+| 指令/技能越堆越多，不确定哪些真有用 | [instruction-ablation](prompts/instruction-ablation.md)（消融审计：三分类盘点 + 盲法 A/B/C 实验，默认删） |
 | 想搭完整 AI 工程流水线 | [ai-reliable-engineering](experience/ai-reliable-engineering.md) · [agent-friendly-workflow](experience/agent-friendly-workflow.md)（E2E 环境 + Review）· [codex-skills-trio](experience/codex-skills-trio.md) |
 | 概念读不懂 / 讲不清 | [concept-fable](prompts/concept-fable.md)（寓言讲透研究生级概念） |
 | 想把经验抄给团队 / 带新人 | [best-practices](experience/best-practices.md)（20 条总纲 + 可粘贴版） |
@@ -51,6 +52,7 @@
 
 | 模板 | 用途 |
 |------|------|
+| [instruction-ablation.md](prompts/instruction-ablation.md) | 指令文本的消融审计：三分类（复述代码→删 / 可机制化→转 lint / 判断性→留），先转机制再删文字，再按预登记规则跑盲法 A/B/C 消融实验实证去留。每条实验设计都对应一种真实翻车（偷读、改标准、自评自夸）。 |
 | [refactor-agents.md](prompts/refactor-agents.md) | 按渐进式披露原则重构 AGENTS.md，把大而全的指令拆成根文件 + 分类文件。 |
 | [commit-message.md](prompts/commit-message.md) | Commit Message 规范（WHY 化）：大改动补 why Body、极重要的补 Decision 块，可写入 AGENTS.md/CLAUDE.md。 |
 
